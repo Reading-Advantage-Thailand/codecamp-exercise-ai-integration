@@ -13,12 +13,12 @@
 ### Setup
 
 1. **Fork** this repository and **clone** your fork
-2. Run `npm install` to install dependencies
+2. Run `pnpm install` to install dependencies
 3. Create a `.env.local` file with your API key:
    ```
    OPENAI_API_KEY=your-key-here
    ```
-4. Run `npm run dev` to start the development server
+4. Run `pnpm dev` to start the development server
 
 ### Step 1: Create the Chat Route Handler (`src/app/api/chat/route.ts`)
 
@@ -40,7 +40,7 @@
 
 ### Step 4: Run Tests
 
-- Run `npm test` to verify your implementations
+- Run `pnpm test` to verify your implementations
 
 ## Acceptance Criteria
 
@@ -49,7 +49,7 @@
 - [ ] Input form sends messages and clears after submission
 - [ ] Loading state shown while AI is generating a response
 - [ ] System prompt is defined in a separate file and used in the route handler
-- [ ] `npm test` passes with all tests green
+- [ ] `pnpm test` passes with all tests green
 
 ## File Structure
 
@@ -79,8 +79,8 @@ codecamp-exercise-ai-integration/
 ## Commands
 
 ```bash
-npm install     # Install dependencies
-npm run dev     # Start dev server at http://localhost:3000
+pnpm install     # Install dependencies
+pnpm dev     # Start dev server at http://localhost:3000
 npm test        # Run all tests
 ```
 
